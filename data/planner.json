@@ -1,0 +1,1605 @@
+{
+  "source": {
+    "sheet": "1KZOPcoxPEP8opxs54x4dZn2ecifJZ2_d3kqvVgbSHvQ",
+    "updated": "2026-11-23"
+  },
+  "weeks": [
+    {
+      "start": "2026-11-24",
+      "end": "2026-12-01",
+      "days": 7,
+      "banner": "C.Sena",
+      "continues": "",
+      "students": [
+        {
+          "label": "C.Sena",
+          "id": 10113,
+          "name": "Sena (Casual)",
+          "type": "Sonic"
+        },
+        {
+          "label": "PT.Juri",
+          "id": 10114,
+          "name": "Juri (Part-Timer)",
+          "type": "Mystic"
+        },
+        {
+          "label": "Niya",
+          "id": 20046,
+          "name": "Niya",
+          "type": "Sonic"
+        },
+        {
+          "label": "Nagusa",
+          "id": 10119,
+          "name": "Nagusa",
+          "type": "Sonic"
+        }
+      ],
+      "raidType": "JFD",
+      "raid": "S54 Escort Drill",
+      "maintenanceHours": 4,
+      "items": [
+        {
+          "category": "Bonus",
+          "amount": 150,
+          "description": "Ibuki Mini-Story On-Time Reading Achievement"
+        },
+        {
+          "category": "Story",
+          "amount": 1020,
+          "description": "Main Story Pt.2: Chapter 1 Part 1"
+        },
+        {
+          "category": "Story",
+          "amount": 1260,
+          "description": "Main Story Pt.2: Chapter 1 Part 2"
+        },
+        {
+          "category": "Story",
+          "amount": 120,
+          "description": "The Ibuki Runaway Incident"
+        },
+        {
+          "category": "Event",
+          "amount": 2080,
+          "description": "(Rerun) Pandemic Hazard ～ Miracle Pancake ～"
+        }
+      ]
+    },
+    {
+      "start": "2026-12-01",
+      "end": "2026-12-08",
+      "days": 7,
+      "banner": "",
+      "continues": "Sena (Casual)",
+      "students": [],
+      "raidType": "GA",
+      "raid": "S36 Binah",
+      "maintenanceHours": 0,
+      "items": []
+    },
+    {
+      "start": "2026-12-08",
+      "end": "2026-12-15",
+      "days": 7,
+      "banner": "Kokoro",
+      "continues": "",
+      "students": [
+        {
+          "label": "Kokoro",
+          "id": 10149,
+          "name": "Kokoro",
+          "type": "Mystic"
+        },
+        {
+          "label": "Kotone",
+          "id": 10150,
+          "name": "Kotone",
+          "type": "Explosion"
+        }
+      ],
+      "raidType": "FRR",
+      "raid": "S30 Chokmah",
+      "maintenanceHours": 3,
+      "items": [
+        {
+          "category": "Story",
+          "amount": 480,
+          "description": "Main Story 2.2.1"
+        },
+        {
+          "category": "Event",
+          "amount": 1905,
+          "description": "Dive into OCEAN!"
+        }
+      ]
+    },
+    {
+      "start": "2026-12-15",
+      "end": "2026-12-22",
+      "days": 7,
+      "banner": "",
+      "continues": "Kokoro",
+      "students": [],
+      "raidType": "TA",
+      "raid": "S89 Perorodzilla",
+      "maintenanceHours": 0,
+      "items": []
+    },
+    {
+      "start": "2026-12-22",
+      "end": "2026-12-29",
+      "days": 7,
+      "banner": "S.Kasumi",
+      "continues": "",
+      "students": [
+        {
+          "label": "S.Kasumi",
+          "id": 20061,
+          "name": "Kasumi (Swimsuit)",
+          "type": "Pierce"
+        },
+        {
+          "label": "S.Seia",
+          "id": 10123,
+          "name": "Seia (Swimsuit)",
+          "type": "Pierce"
+        },
+        {
+          "label": "S.Hasumi",
+          "id": 10124,
+          "name": "Hasumi (Swimsuit)",
+          "type": "Pierce"
+        },
+        {
+          "label": "S.Fubuki",
+          "id": 20037,
+          "name": "Fubuki (Swimsuit)",
+          "type": "Explosion"
+        },
+        {
+          "label": "S.Moe",
+          "id": 10097,
+          "name": "Moe (Swimsuit)",
+          "type": "Sonic"
+        }
+      ],
+      "raidType": "JFD",
+      "raid": "S55 Shooting Drill",
+      "maintenanceHours": 3,
+      "items": [
+        {
+          "category": "Event",
+          "amount": 1740,
+          "description": "(Rerun) Summer Sky's Promise"
+        }
+      ]
+    },
+    {
+      "start": "2026-12-29",
+      "end": "2027-01-05",
+      "days": 7,
+      "banner": "",
+      "continues": "Kasumi (Swimsuit)",
+      "students": [],
+      "raidType": "GA",
+      "raid": "S37 ShiroKuro",
+      "maintenanceHours": 0,
+      "items": []
+    },
+    {
+      "start": "2027-01-05",
+      "end": "2027-01-12",
+      "days": 7,
+      "banner": "Anna",
+      "continues": "",
+      "students": [
+        {
+          "label": "Anna",
+          "id": 10151,
+          "name": "Anna",
+          "type": "Pierce"
+        },
+        {
+          "label": "Erina",
+          "id": 20062,
+          "name": "Erina",
+          "type": "Sonic"
+        }
+      ],
+      "raidType": "FRR",
+      "raid": "S31 Tiphareth",
+      "maintenanceHours": 3,
+      "items": [
+        {
+          "category": "Event",
+          "amount": 1920,
+          "description": "It's Our Engine! ~Escape From No. 183 ~"
+        }
+      ]
+    },
+    {
+      "start": "2027-01-12",
+      "end": "2027-01-19",
+      "days": 7,
+      "banner": "",
+      "continues": "Anna",
+      "students": [],
+      "raidType": "TA",
+      "raid": "S90 Drumbarka",
+      "maintenanceHours": 0,
+      "items": []
+    },
+    {
+      "start": "2027-01-19",
+      "end": "2027-01-26",
+      "days": 7,
+      "banner": "Tsumugi",
+      "continues": "",
+      "students": [
+        {
+          "label": "Tsumugi",
+          "id": 10152,
+          "name": "Tsumugi",
+          "type": "Pierce"
+        },
+        {
+          "label": "Eri",
+          "id": 10125,
+          "name": "Eri",
+          "type": "Sonic"
+        },
+        {
+          "label": "Kanoe",
+          "id": 10126,
+          "name": "Kanoe",
+          "type": "Mystic"
+        },
+        {
+          "label": "S.Saki",
+          "id": 10072,
+          "name": "Saki (Swimsuit)",
+          "type": "Explosion"
+        },
+        {
+          "label": "S.Miyako",
+          "id": 10071,
+          "name": "Miyako (Swimsuit)",
+          "type": "Explosion"
+        }
+      ],
+      "raidType": "JFD",
+      "raid": "S56 Escort Drill",
+      "maintenanceHours": 3,
+      "items": [
+        {
+          "category": "Bonus",
+          "amount": 80,
+          "description": "Dragon Palace Mini Story On-Time Reading"
+        },
+        {
+          "category": "Story",
+          "amount": 180,
+          "description": "Occult Society Club Story"
+        },
+        {
+          "category": "Story",
+          "amount": 80,
+          "description": "Dragon Palace Mini Story"
+        },
+        {
+          "category": "Event",
+          "amount": 1900,
+          "description": "(Rerun) We are the Occult Research Society! ～Academy Mysteries and Ancient Spells～"
+        }
+      ]
+    },
+    {
+      "start": "2027-01-26",
+      "end": "2027-02-02",
+      "days": 7,
+      "banner": "",
+      "continues": "Tsumugi",
+      "students": [],
+      "raidType": "GA",
+      "raid": "S38 Geburah",
+      "maintenanceHours": 0,
+      "items": []
+    },
+    {
+      "start": "2027-02-02",
+      "end": "2027-02-09",
+      "days": 7,
+      "banner": "Tomoe (Qipao)",
+      "continues": "",
+      "students": [
+        {
+          "label": "Tomoe (Qipao)",
+          "id": 20038,
+          "name": "Tomoe (Qipao)",
+          "type": "Mystic"
+        },
+        {
+          "label": "Noa",
+          "id": 10052,
+          "name": "Noa",
+          "type": "Mystic"
+        },
+        {
+          "label": "Kanna",
+          "id": 20023,
+          "name": "Kanna",
+          "type": "Pierce"
+        },
+        {
+          "label": "Marina (Qipao)",
+          "id": 10103,
+          "name": "Marina (Qipao)",
+          "type": "Pierce"
+        }
+      ],
+      "raidType": "",
+      "raid": "",
+      "maintenanceHours": 0,
+      "items": [
+        {
+          "category": "Event",
+          "amount": 960,
+          "description": "Special Operation: Lore Pursuit (Season 3)"
+        }
+      ]
+    },
+    {
+      "start": "2027-02-09",
+      "end": "2027-02-16",
+      "days": 7,
+      "banner": "R.Azusa",
+      "continues": "",
+      "students": [
+        {
+          "label": "R.Azusa",
+          "id": 20063,
+          "name": "Azusa (Racing)",
+          "type": "Explosion"
+        },
+        {
+          "label": "R.Hifumi",
+          "id": 10153,
+          "name": "Hifumi (Racing)",
+          "type": "Explosion"
+        }
+      ],
+      "raidType": "FRR",
+      "raid": "S32 Fury of Set",
+      "maintenanceHours": 3,
+      "items": [
+        {
+          "category": "Event",
+          "amount": 1990,
+          "description": "Start Your Engines! ～Long live No. 183!～"
+        }
+      ]
+    },
+    {
+      "start": "2027-02-16",
+      "end": "2027-02-23",
+      "days": 7,
+      "banner": "",
+      "continues": "Azusa (Racing)",
+      "students": [],
+      "raidType": "TA",
+      "raid": "S91 Nightmare Train",
+      "maintenanceHours": 0,
+      "items": []
+    },
+    {
+      "start": "2027-02-23",
+      "end": "2027-03-02",
+      "days": 7,
+      "banner": "Ritsu",
+      "continues": "",
+      "students": [
+        {
+          "label": "Ritsu",
+          "id": 20050,
+          "name": "Ritsu",
+          "type": "Mystic"
+        },
+        {
+          "label": "Miyo",
+          "id": 10127,
+          "name": "Miyo",
+          "type": "Sonic"
+        },
+        {
+          "label": "Fuyu",
+          "id": 10128,
+          "name": "Fuyu",
+          "type": "Sonic"
+        }
+      ],
+      "raidType": "JFD",
+      "raid": "S57 Defense Drill",
+      "maintenanceHours": 3,
+      "items": [
+        {
+          "category": "Event",
+          "amount": 1860,
+          "description": "(Rerun) Art for Whom? ～Art Forgery and the Pursuit of Beauty～"
+        }
+      ]
+    },
+    {
+      "start": "2027-03-02",
+      "end": "2027-03-09",
+      "days": 7,
+      "banner": "Kisaki",
+      "continues": "",
+      "students": [
+        {
+          "label": "Kisaki",
+          "id": 20039,
+          "name": "Kisaki",
+          "type": "Sonic"
+        },
+        {
+          "label": "S.Shiroko",
+          "id": 20027,
+          "name": "Shiroko (Swimsuit)",
+          "type": "Mystic"
+        },
+        {
+          "label": "Reijo",
+          "id": 10104,
+          "name": "Reijo",
+          "type": "Mystic"
+        }
+      ],
+      "raidType": "GA",
+      "raid": "S39 Goz",
+      "maintenanceHours": 0,
+      "items": []
+    },
+    {
+      "start": "2027-03-09",
+      "end": "2027-03-16",
+      "days": 7,
+      "banner": "Manami",
+      "continues": "",
+      "students": [
+        {
+          "label": "Manami",
+          "id": 10154,
+          "name": "Manami",
+          "type": "Sonic"
+        },
+        {
+          "label": "Urara",
+          "id": 20064,
+          "name": "Urara",
+          "type": "Pierce"
+        }
+      ],
+      "raidType": "FRR",
+      "raid": "S33 FRR",
+      "maintenanceHours": 3,
+      "items": []
+    },
+    {
+      "start": "2027-03-16",
+      "end": "2027-03-23",
+      "days": 7,
+      "banner": "",
+      "continues": "Manami",
+      "students": [],
+      "raidType": "TA",
+      "raid": "S92 TA",
+      "maintenanceHours": 0,
+      "items": []
+    },
+    {
+      "start": "2027-03-23",
+      "end": "2027-03-30",
+      "days": 7,
+      "banner": "",
+      "continues": "",
+      "students": [],
+      "raidType": "",
+      "raid": "",
+      "maintenanceHours": 3,
+      "items": []
+    },
+    {
+      "start": "2027-03-30",
+      "end": "2027-04-06",
+      "days": 7,
+      "banner": "",
+      "continues": "",
+      "students": [],
+      "raidType": "",
+      "raid": "",
+      "maintenanceHours": 0,
+      "items": []
+    },
+    {
+      "start": "2027-04-06",
+      "end": "2027-04-13",
+      "days": 7,
+      "banner": "",
+      "continues": "",
+      "students": [],
+      "raidType": "",
+      "raid": "",
+      "maintenanceHours": 0,
+      "items": []
+    },
+    {
+      "start": "2027-04-13",
+      "end": "2027-04-20",
+      "days": 7,
+      "banner": "",
+      "continues": "",
+      "students": [],
+      "raidType": "",
+      "raid": "",
+      "maintenanceHours": 0,
+      "items": []
+    },
+    {
+      "start": "2027-04-20",
+      "end": "2027-04-27",
+      "days": 7,
+      "banner": "",
+      "continues": "",
+      "students": [],
+      "raidType": "",
+      "raid": "",
+      "maintenanceHours": 0,
+      "items": []
+    },
+    {
+      "start": "2027-04-27",
+      "end": "2027-05-04",
+      "days": 7,
+      "banner": "",
+      "continues": "",
+      "students": [],
+      "raidType": "",
+      "raid": "",
+      "maintenanceHours": 0,
+      "items": []
+    },
+    {
+      "start": "2027-05-04",
+      "end": "2027-05-11",
+      "days": 7,
+      "banner": "Pre-fest",
+      "continues": "",
+      "students": [
+        {
+          "label": "Pre-fest",
+          "id": null,
+          "name": "Pre-fest",
+          "type": null
+        }
+      ],
+      "raidType": "",
+      "raid": "",
+      "maintenanceHours": 0,
+      "items": []
+    },
+    {
+      "start": "2027-05-11",
+      "end": "2027-05-18",
+      "days": 7,
+      "banner": "Fest",
+      "continues": "",
+      "students": [
+        {
+          "label": "Fest",
+          "id": null,
+          "name": "Fest",
+          "type": null
+        },
+        {
+          "label": "S.Nagisa",
+          "id": 20048,
+          "name": "Nagisa (Swimsuit)",
+          "type": "Sonic"
+        },
+        {
+          "label": "S.Mika",
+          "id": 10122,
+          "name": "Mika (Swimsuit)",
+          "type": "Sonic"
+        }
+      ],
+      "raidType": "",
+      "raid": "",
+      "maintenanceHours": 0,
+      "items": []
+    },
+    {
+      "start": "2027-05-18",
+      "end": "2027-05-25",
+      "days": 7,
+      "banner": "",
+      "continues": "Fest",
+      "students": [],
+      "raidType": "",
+      "raid": "",
+      "maintenanceHours": 0,
+      "items": []
+    },
+    {
+      "start": "2027-05-25",
+      "end": "2027-06-01",
+      "days": 7,
+      "banner": "",
+      "continues": "",
+      "students": [],
+      "raidType": "",
+      "raid": "",
+      "maintenanceHours": 0,
+      "items": []
+    },
+    {
+      "start": "2027-06-01",
+      "end": "2027-06-08",
+      "days": 7,
+      "banner": "",
+      "continues": "",
+      "students": [],
+      "raidType": "",
+      "raid": "",
+      "maintenanceHours": 0,
+      "items": []
+    },
+    {
+      "start": "2027-06-08",
+      "end": "2027-06-15",
+      "days": 7,
+      "banner": "",
+      "continues": "",
+      "students": [],
+      "raidType": "",
+      "raid": "",
+      "maintenanceHours": 0,
+      "items": []
+    },
+    {
+      "start": "2027-06-15",
+      "end": "2027-06-22",
+      "days": 7,
+      "banner": "",
+      "continues": "",
+      "students": [],
+      "raidType": "",
+      "raid": "",
+      "maintenanceHours": 0,
+      "items": []
+    },
+    {
+      "start": "2027-06-22",
+      "end": "2027-06-29",
+      "days": 7,
+      "banner": "",
+      "continues": "",
+      "students": [],
+      "raidType": "",
+      "raid": "",
+      "maintenanceHours": 0,
+      "items": []
+    },
+    {
+      "start": "2027-06-29",
+      "end": "2027-07-06",
+      "days": 7,
+      "banner": "",
+      "continues": "",
+      "students": [],
+      "raidType": "",
+      "raid": "",
+      "maintenanceHours": 0,
+      "items": []
+    },
+    {
+      "start": "2027-07-06",
+      "end": "2027-07-13",
+      "days": 7,
+      "banner": "",
+      "continues": "",
+      "students": [],
+      "raidType": "",
+      "raid": "",
+      "maintenanceHours": 0,
+      "items": []
+    },
+    {
+      "start": "2027-07-13",
+      "end": "2027-07-20",
+      "days": 7,
+      "banner": "",
+      "continues": "",
+      "students": [],
+      "raidType": "",
+      "raid": "",
+      "maintenanceHours": 0,
+      "items": []
+    },
+    {
+      "start": "2027-07-20",
+      "end": "2027-07-27",
+      "days": 7,
+      "banner": "",
+      "continues": "",
+      "students": [],
+      "raidType": "",
+      "raid": "",
+      "maintenanceHours": 0,
+      "items": []
+    },
+    {
+      "start": "2027-07-27",
+      "end": "2027-08-03",
+      "days": 7,
+      "banner": "",
+      "continues": "",
+      "students": [],
+      "raidType": "",
+      "raid": "",
+      "maintenanceHours": 0,
+      "items": []
+    },
+    {
+      "start": "2027-08-03",
+      "end": "2027-08-10",
+      "days": 7,
+      "banner": "",
+      "continues": "",
+      "students": [],
+      "raidType": "",
+      "raid": "",
+      "maintenanceHours": 0,
+      "items": []
+    },
+    {
+      "start": "2027-08-10",
+      "end": "2027-08-17",
+      "days": 7,
+      "banner": "",
+      "continues": "",
+      "students": [],
+      "raidType": "",
+      "raid": "",
+      "maintenanceHours": 0,
+      "items": []
+    },
+    {
+      "start": "2027-08-17",
+      "end": "2027-08-24",
+      "days": 7,
+      "banner": "",
+      "continues": "",
+      "students": [],
+      "raidType": "",
+      "raid": "",
+      "maintenanceHours": 0,
+      "items": []
+    },
+    {
+      "start": "2027-08-24",
+      "end": "2027-08-31",
+      "days": 7,
+      "banner": "",
+      "continues": "",
+      "students": [],
+      "raidType": "",
+      "raid": "",
+      "maintenanceHours": 0,
+      "items": []
+    },
+    {
+      "start": "2027-08-31",
+      "end": "2027-09-07",
+      "days": 7,
+      "banner": "",
+      "continues": "",
+      "students": [],
+      "raidType": "",
+      "raid": "",
+      "maintenanceHours": 0,
+      "items": []
+    },
+    {
+      "start": "2027-09-07",
+      "end": "2027-09-14",
+      "days": 7,
+      "banner": "",
+      "continues": "",
+      "students": [],
+      "raidType": "",
+      "raid": "",
+      "maintenanceHours": 0,
+      "items": []
+    },
+    {
+      "start": "2027-09-14",
+      "end": "2027-09-21",
+      "days": 7,
+      "banner": "",
+      "continues": "",
+      "students": [],
+      "raidType": "",
+      "raid": "",
+      "maintenanceHours": 0,
+      "items": []
+    },
+    {
+      "start": "2027-09-21",
+      "end": "2027-09-28",
+      "days": 7,
+      "banner": "",
+      "continues": "",
+      "students": [],
+      "raidType": "",
+      "raid": "",
+      "maintenanceHours": 0,
+      "items": []
+    },
+    {
+      "start": "2027-09-28",
+      "end": "2027-10-05",
+      "days": 7,
+      "banner": "",
+      "continues": "",
+      "students": [],
+      "raidType": "",
+      "raid": "",
+      "maintenanceHours": 0,
+      "items": []
+    },
+    {
+      "start": "2027-10-05",
+      "end": "2027-10-12",
+      "days": 7,
+      "banner": "",
+      "continues": "",
+      "students": [],
+      "raidType": "",
+      "raid": "",
+      "maintenanceHours": 0,
+      "items": []
+    },
+    {
+      "start": "2027-10-12",
+      "end": "2027-10-19",
+      "days": 7,
+      "banner": "",
+      "continues": "",
+      "students": [],
+      "raidType": "",
+      "raid": "",
+      "maintenanceHours": 0,
+      "items": []
+    },
+    {
+      "start": "2027-10-19",
+      "end": "2027-10-26",
+      "days": 7,
+      "banner": "",
+      "continues": "",
+      "students": [],
+      "raidType": "",
+      "raid": "",
+      "maintenanceHours": 0,
+      "items": []
+    },
+    {
+      "start": "2027-10-26",
+      "end": "2027-11-02",
+      "days": 7,
+      "banner": "",
+      "continues": "",
+      "students": [],
+      "raidType": "",
+      "raid": "",
+      "maintenanceHours": 0,
+      "items": []
+    },
+    {
+      "start": "2027-11-02",
+      "end": "2027-11-09",
+      "days": 7,
+      "banner": "",
+      "continues": "",
+      "students": [],
+      "raidType": "",
+      "raid": "",
+      "maintenanceHours": 0,
+      "items": []
+    },
+    {
+      "start": "2027-11-09",
+      "end": "2027-11-16",
+      "days": 7,
+      "banner": "",
+      "continues": "",
+      "students": [],
+      "raidType": "",
+      "raid": "",
+      "maintenanceHours": 0,
+      "items": []
+    },
+    {
+      "start": "2027-11-16",
+      "end": "2027-11-23",
+      "days": 7,
+      "banner": "",
+      "continues": "",
+      "students": [],
+      "raidType": "",
+      "raid": "",
+      "maintenanceHours": 0,
+      "items": []
+    },
+    {
+      "start": "2027-11-23",
+      "end": "2027-11-30",
+      "days": 7,
+      "banner": "",
+      "continues": "",
+      "students": [],
+      "raidType": "",
+      "raid": "",
+      "maintenanceHours": 0,
+      "items": []
+    },
+    {
+      "start": "2027-11-30",
+      "end": "2027-12-07",
+      "days": 7,
+      "banner": "",
+      "continues": "",
+      "students": [],
+      "raidType": "",
+      "raid": "",
+      "maintenanceHours": 0,
+      "items": []
+    },
+    {
+      "start": "2027-12-07",
+      "end": "2027-12-14",
+      "days": 7,
+      "banner": "",
+      "continues": "",
+      "students": [],
+      "raidType": "",
+      "raid": "",
+      "maintenanceHours": 0,
+      "items": []
+    },
+    {
+      "start": "2027-12-14",
+      "end": "2027-12-21",
+      "days": 7,
+      "banner": "",
+      "continues": "",
+      "students": [],
+      "raidType": "",
+      "raid": "",
+      "maintenanceHours": 0,
+      "items": []
+    },
+    {
+      "start": "2027-12-21",
+      "end": "2027-12-28",
+      "days": 7,
+      "banner": "",
+      "continues": "",
+      "students": [],
+      "raidType": "",
+      "raid": "",
+      "maintenanceHours": 0,
+      "items": []
+    },
+    {
+      "start": "2027-12-28",
+      "end": "2028-01-04",
+      "days": 7,
+      "banner": "",
+      "continues": "",
+      "students": [],
+      "raidType": "",
+      "raid": "",
+      "maintenanceHours": 0,
+      "items": []
+    },
+    {
+      "start": "2028-01-04",
+      "end": "2028-01-11",
+      "days": 7,
+      "banner": "",
+      "continues": "",
+      "students": [],
+      "raidType": "",
+      "raid": "",
+      "maintenanceHours": 0,
+      "items": []
+    },
+    {
+      "start": "2028-01-11",
+      "end": "2028-01-18",
+      "days": 7,
+      "banner": "",
+      "continues": "",
+      "students": [],
+      "raidType": "",
+      "raid": "",
+      "maintenanceHours": 0,
+      "items": []
+    },
+    {
+      "start": "2028-01-18",
+      "end": "2028-01-25",
+      "days": 7,
+      "banner": "",
+      "continues": "",
+      "students": [],
+      "raidType": "",
+      "raid": "",
+      "maintenanceHours": 0,
+      "items": []
+    },
+    {
+      "start": "2028-01-25",
+      "end": "2028-02-01",
+      "days": 7,
+      "banner": "",
+      "continues": "",
+      "students": [],
+      "raidType": "",
+      "raid": "",
+      "maintenanceHours": 0,
+      "items": []
+    },
+    {
+      "start": "2028-02-01",
+      "end": "2028-02-08",
+      "days": 7,
+      "banner": "",
+      "continues": "",
+      "students": [],
+      "raidType": "",
+      "raid": "",
+      "maintenanceHours": 0,
+      "items": []
+    },
+    {
+      "start": "2028-02-08",
+      "end": "2028-02-15",
+      "days": 7,
+      "banner": "",
+      "continues": "",
+      "students": [],
+      "raidType": "",
+      "raid": "",
+      "maintenanceHours": 0,
+      "items": []
+    },
+    {
+      "start": "2028-02-15",
+      "end": "2028-02-22",
+      "days": 7,
+      "banner": "",
+      "continues": "",
+      "students": [],
+      "raidType": "",
+      "raid": "",
+      "maintenanceHours": 0,
+      "items": []
+    },
+    {
+      "start": "2028-02-22",
+      "end": "2028-02-29",
+      "days": 7,
+      "banner": "",
+      "continues": "",
+      "students": [],
+      "raidType": "",
+      "raid": "",
+      "maintenanceHours": 0,
+      "items": []
+    },
+    {
+      "start": "2028-02-29",
+      "end": "2028-03-07",
+      "days": 7,
+      "banner": "",
+      "continues": "",
+      "students": [],
+      "raidType": "",
+      "raid": "",
+      "maintenanceHours": 0,
+      "items": []
+    },
+    {
+      "start": "2028-03-07",
+      "end": "2028-03-14",
+      "days": 7,
+      "banner": "",
+      "continues": "",
+      "students": [],
+      "raidType": "",
+      "raid": "",
+      "maintenanceHours": 0,
+      "items": []
+    },
+    {
+      "start": "2028-03-14",
+      "end": "2028-03-21",
+      "days": 7,
+      "banner": "",
+      "continues": "",
+      "students": [],
+      "raidType": "",
+      "raid": "",
+      "maintenanceHours": 0,
+      "items": []
+    },
+    {
+      "start": "2028-03-21",
+      "end": "2028-03-28",
+      "days": 7,
+      "banner": "",
+      "continues": "",
+      "students": [],
+      "raidType": "",
+      "raid": "",
+      "maintenanceHours": 0,
+      "items": []
+    },
+    {
+      "start": "2028-03-28",
+      "end": "2028-04-04",
+      "days": 7,
+      "banner": "",
+      "continues": "",
+      "students": [],
+      "raidType": "",
+      "raid": "",
+      "maintenanceHours": 0,
+      "items": []
+    },
+    {
+      "start": "2028-04-04",
+      "end": "2028-04-11",
+      "days": 7,
+      "banner": "",
+      "continues": "",
+      "students": [],
+      "raidType": "",
+      "raid": "",
+      "maintenanceHours": 0,
+      "items": []
+    },
+    {
+      "start": "2028-04-11",
+      "end": "2028-04-18",
+      "days": 7,
+      "banner": "",
+      "continues": "",
+      "students": [],
+      "raidType": "",
+      "raid": "",
+      "maintenanceHours": 0,
+      "items": []
+    },
+    {
+      "start": "2028-04-18",
+      "end": "2028-04-25",
+      "days": 7,
+      "banner": "",
+      "continues": "",
+      "students": [],
+      "raidType": "",
+      "raid": "",
+      "maintenanceHours": 0,
+      "items": []
+    },
+    {
+      "start": "2028-04-25",
+      "end": "2028-05-02",
+      "days": 7,
+      "banner": "",
+      "continues": "",
+      "students": [],
+      "raidType": "",
+      "raid": "",
+      "maintenanceHours": 0,
+      "items": []
+    },
+    {
+      "start": "2028-05-02",
+      "end": "2028-05-09",
+      "days": 7,
+      "banner": "",
+      "continues": "",
+      "students": [],
+      "raidType": "",
+      "raid": "",
+      "maintenanceHours": 0,
+      "items": []
+    },
+    {
+      "start": "2028-05-09",
+      "end": "2028-05-16",
+      "days": 7,
+      "banner": "",
+      "continues": "",
+      "students": [],
+      "raidType": "",
+      "raid": "",
+      "maintenanceHours": 0,
+      "items": []
+    },
+    {
+      "start": "2028-05-16",
+      "end": "2028-05-23",
+      "days": 7,
+      "banner": "",
+      "continues": "",
+      "students": [],
+      "raidType": "",
+      "raid": "",
+      "maintenanceHours": 0,
+      "items": []
+    },
+    {
+      "start": "2028-05-23",
+      "end": "2028-05-30",
+      "days": 7,
+      "banner": "",
+      "continues": "",
+      "students": [],
+      "raidType": "",
+      "raid": "",
+      "maintenanceHours": 0,
+      "items": []
+    },
+    {
+      "start": "2028-05-30",
+      "end": "2028-06-06",
+      "days": 7,
+      "banner": "",
+      "continues": "",
+      "students": [],
+      "raidType": "",
+      "raid": "",
+      "maintenanceHours": 0,
+      "items": []
+    },
+    {
+      "start": "2028-06-06",
+      "end": "2028-06-13",
+      "days": 7,
+      "banner": "",
+      "continues": "",
+      "students": [],
+      "raidType": "",
+      "raid": "",
+      "maintenanceHours": 0,
+      "items": []
+    },
+    {
+      "start": "2028-06-13",
+      "end": "2028-06-20",
+      "days": 7,
+      "banner": "",
+      "continues": "",
+      "students": [],
+      "raidType": "",
+      "raid": "",
+      "maintenanceHours": 0,
+      "items": []
+    },
+    {
+      "start": "2028-06-20",
+      "end": "2028-06-27",
+      "days": 7,
+      "banner": "",
+      "continues": "",
+      "students": [],
+      "raidType": "",
+      "raid": "",
+      "maintenanceHours": 0,
+      "items": []
+    },
+    {
+      "start": "2028-06-27",
+      "end": "2028-07-04",
+      "days": 7,
+      "banner": "",
+      "continues": "",
+      "students": [],
+      "raidType": "",
+      "raid": "",
+      "maintenanceHours": 0,
+      "items": []
+    },
+    {
+      "start": "2028-07-04",
+      "end": "2028-07-11",
+      "days": 7,
+      "banner": "",
+      "continues": "",
+      "students": [],
+      "raidType": "",
+      "raid": "",
+      "maintenanceHours": 0,
+      "items": []
+    },
+    {
+      "start": "2028-07-11",
+      "end": "2028-07-18",
+      "days": 7,
+      "banner": "",
+      "continues": "",
+      "students": [],
+      "raidType": "",
+      "raid": "",
+      "maintenanceHours": 0,
+      "items": []
+    },
+    {
+      "start": "2028-07-18",
+      "end": "2028-07-25",
+      "days": 7,
+      "banner": "",
+      "continues": "",
+      "students": [],
+      "raidType": "",
+      "raid": "",
+      "maintenanceHours": 0,
+      "items": []
+    },
+    {
+      "start": "2028-07-25",
+      "end": "2028-08-01",
+      "days": 7,
+      "banner": "",
+      "continues": "",
+      "students": [],
+      "raidType": "",
+      "raid": "",
+      "maintenanceHours": 0,
+      "items": []
+    },
+    {
+      "start": "2028-08-01",
+      "end": "2028-08-08",
+      "days": 7,
+      "banner": "",
+      "continues": "",
+      "students": [],
+      "raidType": "",
+      "raid": "",
+      "maintenanceHours": 0,
+      "items": []
+    },
+    {
+      "start": "2028-08-08",
+      "end": "2028-08-15",
+      "days": 7,
+      "banner": "",
+      "continues": "",
+      "students": [],
+      "raidType": "",
+      "raid": "",
+      "maintenanceHours": 0,
+      "items": []
+    },
+    {
+      "start": "2028-08-15",
+      "end": "2028-08-22",
+      "days": 7,
+      "banner": "",
+      "continues": "",
+      "students": [],
+      "raidType": "",
+      "raid": "",
+      "maintenanceHours": 0,
+      "items": []
+    },
+    {
+      "start": "2028-08-22",
+      "end": "2028-08-29",
+      "days": 7,
+      "banner": "",
+      "continues": "",
+      "students": [],
+      "raidType": "",
+      "raid": "",
+      "maintenanceHours": 0,
+      "items": []
+    },
+    {
+      "start": "2028-08-29",
+      "end": "2028-09-05",
+      "days": 7,
+      "banner": "",
+      "continues": "",
+      "students": [],
+      "raidType": "",
+      "raid": "",
+      "maintenanceHours": 0,
+      "items": []
+    },
+    {
+      "start": "2028-09-05",
+      "end": "2028-09-12",
+      "days": 7,
+      "banner": "Sexy Seia",
+      "continues": "",
+      "students": [
+        {
+          "label": "Sexy Seia",
+          "id": null,
+          "name": "Sexy Seia",
+          "type": null
+        }
+      ],
+      "raidType": "",
+      "raid": "",
+      "maintenanceHours": 0,
+      "items": []
+    },
+    {
+      "start": "2028-09-12",
+      "end": "2028-09-19",
+      "days": 7,
+      "banner": "",
+      "continues": "Sexy Seia",
+      "students": [],
+      "raidType": "",
+      "raid": "",
+      "maintenanceHours": 0,
+      "items": []
+    }
+  ],
+  "rules": {
+    "pvpRanks": [
+      {
+        "label": "Rank 1",
+        "pyro": 45
+      },
+      {
+        "label": "Rank 2",
+        "pyro": 40
+      },
+      {
+        "label": "Rank 3-10",
+        "pyro": 35
+      },
+      {
+        "label": "Rank 11-100",
+        "pyro": 30
+      },
+      {
+        "label": "Rank 101-200",
+        "pyro": 25
+      },
+      {
+        "label": "Rank 201-500",
+        "pyro": 20
+      },
+      {
+        "label": "Rank 501-1000",
+        "pyro": 18
+      },
+      {
+        "label": "Rank 1001-2000",
+        "pyro": 16
+      },
+      {
+        "label": "Rank 2001-4000",
+        "pyro": 14
+      },
+      {
+        "label": "Rank 4001-8000",
+        "pyro": 12
+      },
+      {
+        "label": "Rank 8001-15000",
+        "pyro": 10
+      }
+    ],
+    "raidRanks": [
+      {
+        "label": "Platinum",
+        "pyro": 1200
+      },
+      {
+        "label": "Gold",
+        "pyro": 1000
+      },
+      {
+        "label": "Silver",
+        "pyro": 800
+      },
+      {
+        "label": "Bronze",
+        "pyro": 600
+      }
+    ],
+    "refreshCosts": [
+      {
+        "label": "None",
+        "cost": 0
+      },
+      {
+        "label": "1x",
+        "cost": 30
+      },
+      {
+        "label": "2x",
+        "cost": 60
+      },
+      {
+        "label": "3x",
+        "cost": 90
+      },
+      {
+        "label": "6x",
+        "cost": 270
+      },
+      {
+        "label": "9x",
+        "cost": 570
+      },
+      {
+        "label": "12x",
+        "cost": 1020
+      },
+      {
+        "label": "15x",
+        "cost": 1620
+      },
+      {
+        "label": "20x",
+        "cost": 3120
+      }
+    ],
+    "rebates": [
+      {
+        "pulls": 80,
+        "free": 10
+      },
+      {
+        "pulls": 140,
+        "free": 20
+      },
+      {
+        "pulls": 160,
+        "free": 30
+      },
+      {
+        "pulls": 180,
+        "free": 40
+      },
+      {
+        "pulls": 280,
+        "free": 50
+      },
+      {
+        "pulls": 340,
+        "free": 60
+      },
+      {
+        "pulls": 360,
+        "free": 70
+      }
+    ]
+  }
+}

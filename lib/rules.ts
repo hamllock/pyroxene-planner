@@ -1,0 +1,11 @@
+export const PULL_COST = 120;
+export const DAILY_MISSIONS = 20;
+export const WEEKLY_MISSIONS = 120;
+export const LOGIN_PER_DAY = 15;
+export const MAINTENANCE_PER_HOUR = 120;
+export const RAID_SCORE_REWARD = 650;
+export const RAID_ACHIEVEMENTS = { TA: 70, GA: 70, JFD: 70, FRR: 10, "": 0 } as const;
+export const GA_TICKET_PULLS = 10;
+export const MONTHLY_PACK = { daily: 40, instant: 392 };
+export const HALF_MONTHLY_PACK = { daily: 20, instant: 176 };
+export const REBATE_CAP = { pulls: 380, free: 80 };
