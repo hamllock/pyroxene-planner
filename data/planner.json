@@ -1,84 +1,9 @@
 {
   "source": {
     "sheet": "1KZOPcoxPEP8opxs54x4dZn2ecifJZ2_d3kqvVgbSHvQ",
-    "updated": "2026-11-23"
+    "updated": "2026-12-06"
   },
   "weeks": [
-    {
-      "start": "2026-11-24",
-      "end": "2026-12-01",
-      "days": 7,
-      "banner": "C.Sena",
-      "continues": "",
-      "students": [
-        {
-          "label": "C.Sena",
-          "id": 10113,
-          "name": "Sena (Casual)",
-          "type": "Sonic"
-        },
-        {
-          "label": "PT.Juri",
-          "id": 10114,
-          "name": "Juri (Part-Timer)",
-          "type": "Mystic"
-        },
-        {
-          "label": "Niya",
-          "id": 20046,
-          "name": "Niya",
-          "type": "Sonic"
-        },
-        {
-          "label": "Nagusa",
-          "id": 10119,
-          "name": "Nagusa",
-          "type": "Sonic"
-        }
-      ],
-      "raidType": "JFD",
-      "raid": "S54 Escort Drill",
-      "maintenanceHours": 4,
-      "items": [
-        {
-          "category": "Bonus",
-          "amount": 150,
-          "description": "Ibuki Mini-Story On-Time Reading Achievement"
-        },
-        {
-          "category": "Story",
-          "amount": 1020,
-          "description": "Main Story Pt.2: Chapter 1 Part 1"
-        },
-        {
-          "category": "Story",
-          "amount": 1260,
-          "description": "Main Story Pt.2: Chapter 1 Part 2"
-        },
-        {
-          "category": "Story",
-          "amount": 120,
-          "description": "The Ibuki Runaway Incident"
-        },
-        {
-          "category": "Event",
-          "amount": 2080,
-          "description": "(Rerun) Pandemic Hazard ～ Miracle Pancake ～"
-        }
-      ]
-    },
-    {
-      "start": "2026-12-01",
-      "end": "2026-12-08",
-      "days": 7,
-      "banner": "",
-      "continues": "Sena (Casual)",
-      "students": [],
-      "raidType": "GA",
-      "raid": "S36 Binah",
-      "maintenanceHours": 0,
-      "items": []
-    },
     {
       "start": "2026-12-08",
       "end": "2026-12-15",
@@ -344,6 +269,11 @@
       "maintenanceHours": 0,
       "items": [
         {
+          "category": "Story",
+          "amount": 220,
+          "description": "Main Story 2.EX.3"
+        },
+        {
           "category": "Event",
           "amount": 960,
           "description": "Special Operation: Lore Pursuit (Season 3)"
@@ -459,7 +389,18 @@
       "raidType": "GA",
       "raid": "S39 Goz",
       "maintenanceHours": 0,
-      "items": []
+      "items": [
+        {
+          "category": "Bonus",
+          "amount": 40,
+          "description": "183 vs 227 on-time achievement"
+        },
+        {
+          "category": "Story",
+          "amount": 40,
+          "description": "183 VS 227"
+        }
+      ]
     },
     {
       "start": "2027-03-09",
@@ -482,9 +423,15 @@
         }
       ],
       "raidType": "FRR",
-      "raid": "S33 FRR",
+      "raid": "S33 Chokmah",
       "maintenanceHours": 3,
-      "items": []
+      "items": [
+        {
+          "category": "Event",
+          "amount": 1905,
+          "description": "Art of Manipulation ～The Ivory Tower and the Uninvited Guest～"
+        }
+      ]
     },
     {
       "start": "2027-03-16",
@@ -494,7 +441,7 @@
       "continues": "Manami",
       "students": [],
       "raidType": "TA",
-      "raid": "S92 TA",
+      "raid": "S92 Hod",
       "maintenanceHours": 0,
       "items": []
     },
@@ -505,8 +452,8 @@
       "banner": "",
       "continues": "",
       "students": [],
-      "raidType": "",
-      "raid": "",
+      "raidType": "JFD",
+      "raid": "S58 Drlll",
       "maintenanceHours": 3,
       "items": []
     },
@@ -517,8 +464,8 @@
       "banner": "",
       "continues": "",
       "students": [],
-      "raidType": "",
-      "raid": "",
+      "raidType": "GA",
+      "raid": "S40",
       "maintenanceHours": 0,
       "items": []
     },
@@ -531,7 +478,7 @@
       "students": [],
       "raidType": "",
       "raid": "",
-      "maintenanceHours": 0,
+      "maintenanceHours": 3,
       "items": []
     },
     {
